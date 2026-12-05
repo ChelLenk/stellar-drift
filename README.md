@@ -80,3 +80,13 @@ in orbit of the sixth) for screenshots and testing.
   asteroids, anomalies, station).
 - `game/ship.js` — flight physics, fuel, hull, nav autopilot.
 - `game/planets.js` — surveying, resources, refuelling.
+- `game/render.js` — canvas drawing: star map, ship, HUD, log, screens.
+- `game/input.js` — keyboard and mouse.
+- `main.ts` — hands the entry in: copies `game/` and `screenshots/` to
+  `/output` and writes `/output/dossier.json` (see `vendor/makefun-game.ts`).
+- `screenshots/` — real renders of the game in a browser.
+
+## License
+
+MIT — see `LICENSE`. Original game: original names, art (all drawn in code)
+and fiction; no assets, no copied work.
